@@ -1,0 +1,1630 @@
+{
+ "source": {
+  "name": "data_jobs (2023 data & software job postings)",
+  "author": "Luke Barousse",
+  "url": "https://huggingface.co/datasets/lukebarousse/data_jobs",
+  "license": "Apache-2.0",
+  "rows": 785741,
+  "from": "2023-01-01",
+  "to": "2023-12-31"
+ },
+ "overall": {
+  "postings": 785741,
+  "remoteShare": 8.9,
+  "topSkills": [
+   {
+    "skill": "SQL",
+    "share": 57.6
+   },
+   {
+    "skill": "Python",
+    "share": 57
+   },
+   {
+    "skill": "Amazon Web Services",
+    "share": 21.7
+   },
+   {
+    "skill": "Microsoft Azure",
+    "share": 19.8
+   },
+   {
+    "skill": "R",
+    "share": 19.6
+   },
+   {
+    "skill": "Tableau",
+    "share": 19
+   },
+   {
+    "skill": "Microsoft Excel",
+    "share": 19
+   },
+   {
+    "skill": "Apache Spark",
+    "share": 17.1
+   },
+   {
+    "skill": "Power BI",
+    "share": 14.7
+   },
+   {
+    "skill": "Java",
+    "share": 12.8
+   },
+   {
+    "skill": "Hadoop",
+    "share": 9.7
+   },
+   {
+    "skill": "Scala",
+    "share": 8.5
+   },
+   {
+    "skill": "Snowflake",
+    "share": 8.2
+   },
+   {
+    "skill": "Databricks",
+    "share": 8
+   },
+   {
+    "skill": "Google Cloud Platform",
+    "share": 7.6
+   }
+  ]
+ },
+ "india": {
+  "postings": 51088,
+  "topSkills": [
+   {
+    "skill": "Python",
+    "share": 65.3
+   },
+   {
+    "skill": "SQL",
+    "share": 64.8
+   },
+   {
+    "skill": "Amazon Web Services",
+    "share": 29.9
+   },
+   {
+    "skill": "Apache Spark",
+    "share": 28.7
+   },
+   {
+    "skill": "Microsoft Azure",
+    "share": 27.2
+   },
+   {
+    "skill": "Tableau",
+    "share": 17.7
+   },
+   {
+    "skill": "R",
+    "share": 17
+   },
+   {
+    "skill": "Hadoop",
+    "share": 17
+   },
+   {
+    "skill": "Java",
+    "share": 16.5
+   },
+   {
+    "skill": "Scala",
+    "share": 13.4
+   },
+   {
+    "skill": "Microsoft Excel",
+    "share": 13.4
+   },
+   {
+    "skill": "Power BI",
+    "share": 12.6
+   },
+   {
+    "skill": "Databricks",
+    "share": 12.5
+   },
+   {
+    "skill": "PySpark",
+    "share": 11.9
+   },
+   {
+    "skill": "Snowflake",
+    "share": 11.7
+   }
+  ]
+ },
+ "roles": [
+  {
+   "role": "Data Analyst",
+   "postings": 196075,
+   "medianSalaryUsd": 90000,
+   "salarySamples": 5451,
+   "remoteShare": 6.8,
+   "topSkills": [
+    {
+     "skill": "SQL",
+     "share": 58
+    },
+    {
+     "skill": "Microsoft Excel",
+     "share": 41.9
+    },
+    {
+     "skill": "Python",
+     "share": 35.9
+    },
+    {
+     "skill": "Tableau",
+     "share": 29.1
+    },
+    {
+     "skill": "Power BI",
+     "share": 24.7
+    },
+    {
+     "skill": "R",
+     "share": 18.8
+    },
+    {
+     "skill": "SAS",
+     "share": 8.8
+    },
+    {
+     "skill": "Microsoft PowerPoint",
+     "share": 8.7
+    },
+    {
+     "skill": "Microsoft Word",
+     "share": 8.5
+    },
+    {
+     "skill": "SAP",
+     "share": 7.1
+    },
+    {
+     "skill": "Microsoft Azure",
+     "share": 6.8
+    },
+    {
+     "skill": "Oracle Database",
+     "share": 6.5
+    },
+    {
+     "skill": "Amazon Web Services",
+     "share": 5.7
+    },
+    {
+     "skill": "Microsoft SQL Server",
+     "share": 5.2
+    },
+    {
+     "skill": "Go",
+     "share": 5
+    }
+   ],
+   "india": {
+    "postings": 6121,
+    "topSkills": [
+     {
+      "skill": "SQL",
+      "share": 64.1
+     },
+     {
+      "skill": "Python",
+      "share": 44.7
+     },
+     {
+      "skill": "Microsoft Excel",
+      "share": 42.9
+     },
+     {
+      "skill": "Tableau",
+      "share": 33.8
+     },
+     {
+      "skill": "Power BI",
+      "share": 26.1
+     },
+     {
+      "skill": "R",
+      "share": 20.1
+     },
+     {
+      "skill": "Microsoft Azure",
+      "share": 10.4
+     },
+     {
+      "skill": "SAS",
+      "share": 9.7
+     },
+     {
+      "skill": "Amazon Web Services",
+      "share": 9.2
+     },
+     {
+      "skill": "Microsoft PowerPoint",
+      "share": 7.5
+     },
+     {
+      "skill": "Apache Spark",
+      "share": 6.9
+     },
+     {
+      "skill": "Oracle Database",
+      "share": 6.8
+     },
+     {
+      "skill": "Microsoft Word",
+      "share": 6
+     },
+     {
+      "skill": "Snowflake",
+      "share": 5.3
+     },
+     {
+      "skill": "Flow",
+      "share": 5.3
+     }
+    ]
+   }
+  },
+  {
+   "role": "Data Engineer",
+   "postings": 186241,
+   "medianSalaryUsd": 125000,
+   "salarySamples": 4500,
+   "remoteShare": 11.4,
+   "topSkills": [
+    {
+     "skill": "SQL",
+     "share": 66.8
+    },
+    {
+     "skill": "Python",
+     "share": 63.8
+    },
+    {
+     "skill": "Amazon Web Services",
+     "share": 36.6
+    },
+    {
+     "skill": "Microsoft Azure",
+     "share": 35.8
+    },
+    {
+     "skill": "Apache Spark",
+     "share": 31.7
+    },
+    {
+     "skill": "Java",
+     "share": 21
+    },
+    {
+     "skill": "Apache Kafka",
+     "share": 17.2
+    },
+    {
+     "skill": "Hadoop",
+     "share": 17
+    },
+    {
+     "skill": "Scala",
+     "share": 17
+    },
+    {
+     "skill": "Databricks",
+     "share": 16.2
+    },
+    {
+     "skill": "Snowflake",
+     "share": 15.7
+    },
+    {
+     "skill": "Apache Airflow",
+     "share": 15.1
+    },
+    {
+     "skill": "Google Cloud Platform",
+     "share": 13.1
+    },
+    {
+     "skill": "NoSQL",
+     "share": 13
+    },
+    {
+     "skill": "Git",
+     "share": 11.4
+    }
+   ],
+   "india": {
+    "postings": 19062,
+    "topSkills": [
+     {
+      "skill": "SQL",
+      "share": 72.3
+     },
+     {
+      "skill": "Python",
+      "share": 64.4
+     },
+     {
+      "skill": "Apache Spark",
+      "share": 39.8
+     },
+     {
+      "skill": "Amazon Web Services",
+      "share": 38.9
+     },
+     {
+      "skill": "Microsoft Azure",
+      "share": 38
+     },
+     {
+      "skill": "Java",
+      "share": 22.4
+     },
+     {
+      "skill": "Hadoop",
+      "share": 22.3
+     },
+     {
+      "skill": "Scala",
+      "share": 20.4
+     },
+     {
+      "skill": "Databricks",
+      "share": 20
+     },
+     {
+      "skill": "Apache Kafka",
+      "share": 19.4
+     },
+     {
+      "skill": "PySpark",
+      "share": 18.8
+     },
+     {
+      "skill": "Snowflake",
+      "share": 17.7
+     },
+     {
+      "skill": "Apache Airflow",
+      "share": 16.6
+     },
+     {
+      "skill": "NoSQL",
+      "share": 15.8
+     },
+     {
+      "skill": "Google Cloud Platform",
+      "share": 15
+     }
+    ]
+   }
+  },
+  {
+   "role": "Data Scientist",
+   "postings": 172286,
+   "medianSalaryUsd": 127500,
+   "salarySamples": 5922,
+   "remoteShare": 8.4,
+   "topSkills": [
+    {
+     "skill": "Python",
+     "share": 78
+    },
+    {
+     "skill": "SQL",
+     "share": 54.2
+    },
+    {
+     "skill": "R",
+     "share": 40.9
+    },
+    {
+     "skill": "Tableau",
+     "share": 20.2
+    },
+    {
+     "skill": "Amazon Web Services",
+     "share": 18
+    },
+    {
+     "skill": "Apache Spark",
+     "share": 16.7
+    },
+    {
+     "skill": "Microsoft Azure",
+     "share": 14.9
+    },
+    {
+     "skill": "TensorFlow",
+     "share": 13.1
+    },
+    {
+     "skill": "Microsoft Excel",
+     "share": 12
+    },
+    {
+     "skill": "Java",
+     "share": 11.1
+    },
+    {
+     "skill": "Power BI",
+     "share": 10.8
+    },
+    {
+     "skill": "Hadoop",
+     "share": 10.7
+    },
+    {
+     "skill": "PyTorch",
+     "share": 10.3
+    },
+    {
+     "skill": "Pandas",
+     "share": 10.2
+    },
+    {
+     "skill": "SAS",
+     "share": 10.1
+    }
+   ],
+   "india": {
+    "postings": 13279,
+    "topSkills": [
+     {
+      "skill": "Python",
+      "share": 80.4
+     },
+     {
+      "skill": "SQL",
+      "share": 55.3
+     },
+     {
+      "skill": "R",
+      "share": 37.6
+     },
+     {
+      "skill": "Amazon Web Services",
+      "share": 22.4
+     },
+     {
+      "skill": "Tableau",
+      "share": 21.1
+     },
+     {
+      "skill": "Apache Spark",
+      "share": 20.8
+     },
+     {
+      "skill": "TensorFlow",
+      "share": 20.6
+     },
+     {
+      "skill": "Microsoft Azure",
+      "share": 18.3
+     },
+     {
+      "skill": "PyTorch",
+      "share": 15.8
+     },
+     {
+      "skill": "Hadoop",
+      "share": 15.5
+     },
+     {
+      "skill": "Pandas",
+      "share": 13.1
+     },
+     {
+      "skill": "Microsoft Excel",
+      "share": 12.7
+     },
+     {
+      "skill": "NumPy",
+      "share": 11.7
+     },
+     {
+      "skill": "Java",
+      "share": 11.7
+     },
+     {
+      "skill": "Power BI",
+      "share": 11.3
+     }
+    ]
+   }
+  },
+  {
+   "role": "Business Analyst",
+   "postings": 49063,
+   "medianSalaryUsd": 85000,
+   "salarySamples": 610,
+   "remoteShare": 5.7,
+   "topSkills": [
+    {
+     "skill": "SQL",
+     "share": 47.2
+    },
+    {
+     "skill": "Microsoft Excel",
+     "share": 46.5
+    },
+    {
+     "skill": "Tableau",
+     "share": 25.3
+    },
+    {
+     "skill": "Power BI",
+     "share": 25.1
+    },
+    {
+     "skill": "Python",
+     "share": 22
+    },
+    {
+     "skill": "Microsoft PowerPoint",
+     "share": 12.5
+    },
+    {
+     "skill": "R",
+     "share": 11
+    },
+    {
+     "skill": "Microsoft Word",
+     "share": 10
+    },
+    {
+     "skill": "SAP",
+     "share": 9.9
+    },
+    {
+     "skill": "Microsoft Azure",
+     "share": 6.9
+    },
+    {
+     "skill": "Flow",
+     "share": 6.5
+    },
+    {
+     "skill": "Oracle Database",
+     "share": 6.3
+    },
+    {
+     "skill": "Go",
+     "share": 5.3
+    },
+    {
+     "skill": "Microsoft SQL Server",
+     "share": 5
+    },
+    {
+     "skill": "Amazon Web Services",
+     "share": 5
+    }
+   ],
+   "india": {
+    "postings": 1887,
+    "topSkills": [
+     {
+      "skill": "SQL",
+      "share": 52.9
+     },
+     {
+      "skill": "Microsoft Excel",
+      "share": 45.8
+     },
+     {
+      "skill": "Tableau",
+      "share": 29
+     },
+     {
+      "skill": "Python",
+      "share": 26.4
+     },
+     {
+      "skill": "Power BI",
+      "share": 22.5
+     },
+     {
+      "skill": "R",
+      "share": 13.3
+     },
+     {
+      "skill": "Microsoft PowerPoint",
+      "share": 12.6
+     },
+     {
+      "skill": "Microsoft Azure",
+      "share": 9.7
+     },
+     {
+      "skill": "Microsoft Word",
+      "share": 8.4
+     },
+     {
+      "skill": "Oracle Database",
+      "share": 7.7
+     },
+     {
+      "skill": "Flow",
+      "share": 7.7
+     },
+     {
+      "skill": "Amazon Web Services",
+      "share": 7.6
+     },
+     {
+      "skill": "SAP",
+      "share": 7
+     },
+     {
+      "skill": "Alteryx",
+      "share": 6.8
+     },
+     {
+      "skill": "Go",
+      "share": 6.7
+     }
+    ]
+   }
+  },
+  {
+   "role": "Software Engineer",
+   "postings": 44929,
+   "medianSalaryUsd": 99150,
+   "salarySamples": 467,
+   "remoteShare": 6.5,
+   "topSkills": [
+    {
+     "skill": "Python",
+     "share": 40.5
+    },
+    {
+     "skill": "SQL",
+     "share": 32.8
+    },
+    {
+     "skill": "Amazon Web Services",
+     "share": 27.7
+    },
+    {
+     "skill": "Java",
+     "share": 26.2
+    },
+    {
+     "skill": "Microsoft Azure",
+     "share": 18.9
+    },
+    {
+     "skill": "Kubernetes",
+     "share": 17.6
+    },
+    {
+     "skill": "Docker",
+     "share": 16.8
+    },
+    {
+     "skill": "Linux",
+     "share": 14.7
+    },
+    {
+     "skill": "Go",
+     "share": 13.5
+    },
+    {
+     "skill": "JavaScript",
+     "share": 13.3
+    },
+    {
+     "skill": "Git",
+     "share": 12.3
+    },
+    {
+     "skill": "React",
+     "share": 10.1
+    },
+    {
+     "skill": "Apache Kafka",
+     "share": 9.7
+    },
+    {
+     "skill": "Apache Spark",
+     "share": 9.3
+    },
+    {
+     "skill": "Google Cloud Platform",
+     "share": 8.7
+    }
+   ],
+   "india": {
+    "postings": 1795,
+    "topSkills": [
+     {
+      "skill": "SQL",
+      "share": 53.4
+     },
+     {
+      "skill": "Python",
+      "share": 45.5
+     },
+     {
+      "skill": "Amazon Web Services",
+      "share": 30.4
+     },
+     {
+      "skill": "Java",
+      "share": 26.8
+     },
+     {
+      "skill": "Apache Spark",
+      "share": 23
+     },
+     {
+      "skill": "Microsoft Azure",
+      "share": 21.4
+     },
+     {
+      "skill": "Apache Kafka",
+      "share": 15
+     },
+     {
+      "skill": "Oracle Database",
+      "share": 13.1
+     },
+     {
+      "skill": "Tableau",
+      "share": 13
+     },
+     {
+      "skill": "Hadoop",
+      "share": 12.5
+     },
+     {
+      "skill": "Kubernetes",
+      "share": 11.9
+     },
+     {
+      "skill": "Scala",
+      "share": 11.6
+     },
+     {
+      "skill": "Snowflake",
+      "share": 11.4
+     },
+     {
+      "skill": "Microsoft Excel",
+      "share": 11.3
+     },
+     {
+      "skill": "NoSQL",
+      "share": 11.3
+     }
+    ]
+   }
+  },
+  {
+   "role": "Senior Data Engineer",
+   "postings": 44563,
+   "medianSalaryUsd": 147500,
+   "salarySamples": 1591,
+   "remoteShare": 14.7,
+   "topSkills": [
+    {
+     "skill": "Python",
+     "share": 69.4
+    },
+    {
+     "skill": "SQL",
+     "share": 68.7
+    },
+    {
+     "skill": "Amazon Web Services",
+     "share": 46.4
+    },
+    {
+     "skill": "Microsoft Azure",
+     "share": 38.9
+    },
+    {
+     "skill": "Apache Spark",
+     "share": 38.5
+    },
+    {
+     "skill": "Java",
+     "share": 24.3
+    },
+    {
+     "skill": "Apache Kafka",
+     "share": 23.2
+    },
+    {
+     "skill": "Snowflake",
+     "share": 21.9
+    },
+    {
+     "skill": "Apache Airflow",
+     "share": 20.9
+    },
+    {
+     "skill": "Scala",
+     "share": 20.7
+    },
+    {
+     "skill": "Hadoop",
+     "share": 18.8
+    },
+    {
+     "skill": "Databricks",
+     "share": 18.8
+    },
+    {
+     "skill": "NoSQL",
+     "share": 16.7
+    },
+    {
+     "skill": "Amazon Redshift",
+     "share": 16.1
+    },
+    {
+     "skill": "Google Cloud Platform",
+     "share": 15.1
+    }
+   ],
+   "india": {
+    "postings": 4353,
+    "topSkills": [
+     {
+      "skill": "SQL",
+      "share": 75.2
+     },
+     {
+      "skill": "Python",
+      "share": 69.5
+     },
+     {
+      "skill": "Apache Spark",
+      "share": 47.7
+     },
+     {
+      "skill": "Amazon Web Services",
+      "share": 47.5
+     },
+     {
+      "skill": "Microsoft Azure",
+      "share": 38.9
+     },
+     {
+      "skill": "Apache Kafka",
+      "share": 24.9
+     },
+     {
+      "skill": "Java",
+      "share": 24.8
+     },
+     {
+      "skill": "Hadoop",
+      "share": 23.8
+     },
+     {
+      "skill": "Snowflake",
+      "share": 23.7
+     },
+     {
+      "skill": "Apache Airflow",
+      "share": 22.2
+     },
+     {
+      "skill": "Scala",
+      "share": 21.7
+     },
+     {
+      "skill": "Databricks",
+      "share": 20.3
+     },
+     {
+      "skill": "Amazon Redshift",
+      "share": 19.3
+     },
+     {
+      "skill": "PySpark",
+      "share": 18.8
+     },
+     {
+      "skill": "NoSQL",
+      "share": 17.8
+     }
+    ]
+   }
+  },
+  {
+   "role": "Senior Data Scientist",
+   "postings": 36957,
+   "medianSalaryUsd": 155500,
+   "salarySamples": 1690,
+   "remoteShare": 10.3,
+   "topSkills": [
+    {
+     "skill": "Python",
+     "share": 80.8
+    },
+    {
+     "skill": "SQL",
+     "share": 58
+    },
+    {
+     "skill": "R",
+     "share": 39.7
+    },
+    {
+     "skill": "Amazon Web Services",
+     "share": 23.2
+    },
+    {
+     "skill": "Apache Spark",
+     "share": 20.6
+    },
+    {
+     "skill": "Tableau",
+     "share": 18.5
+    },
+    {
+     "skill": "Microsoft Azure",
+     "share": 17.2
+    },
+    {
+     "skill": "TensorFlow",
+     "share": 15.7
+    },
+    {
+     "skill": "PyTorch",
+     "share": 13.6
+    },
+    {
+     "skill": "Pandas",
+     "share": 11.2
+    },
+    {
+     "skill": "Hadoop",
+     "share": 11
+    },
+    {
+     "skill": "Microsoft Excel",
+     "share": 10.2
+    },
+    {
+     "skill": "Scikit-learn",
+     "share": 10.1
+    },
+    {
+     "skill": "SAS",
+     "share": 9.8
+    },
+    {
+     "skill": "Java",
+     "share": 9.8
+    }
+   ],
+   "india": {
+    "postings": 2486,
+    "topSkills": [
+     {
+      "skill": "Python",
+      "share": 80
+     },
+     {
+      "skill": "SQL",
+      "share": 58.8
+     },
+     {
+      "skill": "R",
+      "share": 33.8
+     },
+     {
+      "skill": "Amazon Web Services",
+      "share": 29.2
+     },
+     {
+      "skill": "Apache Spark",
+      "share": 22.6
+     },
+     {
+      "skill": "Microsoft Azure",
+      "share": 22.1
+     },
+     {
+      "skill": "TensorFlow",
+      "share": 21.5
+     },
+     {
+      "skill": "Tableau",
+      "share": 19.1
+     },
+     {
+      "skill": "PyTorch",
+      "share": 18.7
+     },
+     {
+      "skill": "Hadoop",
+      "share": 14.5
+     },
+     {
+      "skill": "Pandas",
+      "share": 14.3
+     },
+     {
+      "skill": "Scikit-learn",
+      "share": 12.7
+     },
+     {
+      "skill": "Microsoft Excel",
+      "share": 12.4
+     },
+     {
+      "skill": "NumPy",
+      "share": 11.4
+     },
+     {
+      "skill": "Power BI",
+      "share": 10
+     }
+    ]
+   }
+  },
+  {
+   "role": "Senior Data Analyst",
+   "postings": 29216,
+   "medianSalaryUsd": 111175,
+   "salarySamples": 1131,
+   "remoteShare": 8,
+   "topSkills": [
+    {
+     "skill": "SQL",
+     "share": 71.2
+    },
+    {
+     "skill": "Python",
+     "share": 44.4
+    },
+    {
+     "skill": "Tableau",
+     "share": 40.2
+    },
+    {
+     "skill": "Microsoft Excel",
+     "share": 33.3
+    },
+    {
+     "skill": "R",
+     "share": 25.1
+    },
+    {
+     "skill": "Power BI",
+     "share": 24.2
+    },
+    {
+     "skill": "SAS",
+     "share": 11.1
+    },
+    {
+     "skill": "Microsoft Azure",
+     "share": 9.1
+    },
+    {
+     "skill": "Microsoft PowerPoint",
+     "share": 8.6
+    },
+    {
+     "skill": "Amazon Web Services",
+     "share": 8.6
+    },
+    {
+     "skill": "Snowflake",
+     "share": 8
+    },
+    {
+     "skill": "Looker",
+     "share": 8
+    },
+    {
+     "skill": "Oracle Database",
+     "share": 7.6
+    },
+    {
+     "skill": "Microsoft Word",
+     "share": 7
+    },
+    {
+     "skill": "Microsoft SQL Server",
+     "share": 6.8
+    }
+   ],
+   "india": {
+    "postings": 1083,
+    "topSkills": [
+     {
+      "skill": "SQL",
+      "share": 73.5
+     },
+     {
+      "skill": "Python",
+      "share": 47
+     },
+     {
+      "skill": "Tableau",
+      "share": 36.7
+     },
+     {
+      "skill": "Microsoft Excel",
+      "share": 32.4
+     },
+     {
+      "skill": "Power BI",
+      "share": 21.5
+     },
+     {
+      "skill": "R",
+      "share": 20.4
+     },
+     {
+      "skill": "Microsoft Azure",
+      "share": 15.6
+     },
+     {
+      "skill": "Snowflake",
+      "share": 11.3
+     },
+     {
+      "skill": "Apache Spark",
+      "share": 10.3
+     },
+     {
+      "skill": "Amazon Web Services",
+      "share": 10
+     },
+     {
+      "skill": "Microsoft PowerPoint",
+      "share": 9.8
+     },
+     {
+      "skill": "SAS",
+      "share": 9.3
+     },
+     {
+      "skill": "Databricks",
+      "share": 8.9
+     },
+     {
+      "skill": "Jira",
+      "share": 7.6
+     },
+     {
+      "skill": "Microsoft Word",
+      "share": 7.2
+     }
+    ]
+   }
+  },
+  {
+   "role": "Machine Learning Engineer",
+   "postings": 14080,
+   "medianSalaryUsd": 106830,
+   "salarySamples": 576,
+   "remoteShare": 10.6,
+   "topSkills": [
+    {
+     "skill": "Python",
+     "share": 79.5
+    },
+    {
+     "skill": "PyTorch",
+     "share": 36.1
+    },
+    {
+     "skill": "TensorFlow",
+     "share": 35.3
+    },
+    {
+     "skill": "Amazon Web Services",
+     "share": 31.1
+    },
+    {
+     "skill": "SQL",
+     "share": 28.7
+    },
+    {
+     "skill": "Microsoft Azure",
+     "share": 22.4
+    },
+    {
+     "skill": "Apache Spark",
+     "share": 22.3
+    },
+    {
+     "skill": "Docker",
+     "share": 21.9
+    },
+    {
+     "skill": "Java",
+     "share": 19.3
+    },
+    {
+     "skill": "Kubernetes",
+     "share": 19
+    },
+    {
+     "skill": "Scikit-learn",
+     "share": 16.4
+    },
+    {
+     "skill": "Google Cloud Platform",
+     "share": 13.9
+    },
+    {
+     "skill": "Git",
+     "share": 13.3
+    },
+    {
+     "skill": "R",
+     "share": 12.9
+    },
+    {
+     "skill": "Pandas",
+     "share": 12.9
+    }
+   ],
+   "india": {
+    "postings": 671,
+    "topSkills": [
+     {
+      "skill": "Python",
+      "share": 77.4
+     },
+     {
+      "skill": "TensorFlow",
+      "share": 42.4
+     },
+     {
+      "skill": "PyTorch",
+      "share": 42.3
+     },
+     {
+      "skill": "Amazon Web Services",
+      "share": 35
+     },
+     {
+      "skill": "SQL",
+      "share": 33.9
+     },
+     {
+      "skill": "Microsoft Azure",
+      "share": 28
+     },
+     {
+      "skill": "Apache Spark",
+      "share": 22.7
+     },
+     {
+      "skill": "Docker",
+      "share": 21.6
+     },
+     {
+      "skill": "Scikit-learn",
+      "share": 21.3
+     },
+     {
+      "skill": "Kubernetes",
+      "share": 21.1
+     },
+     {
+      "skill": "Keras",
+      "share": 20
+     },
+     {
+      "skill": "Java",
+      "share": 20
+     },
+     {
+      "skill": "R",
+      "share": 19.4
+     },
+     {
+      "skill": "Google Cloud Platform",
+      "share": 16.5
+     },
+     {
+      "skill": "Hadoop",
+      "share": 14.1
+     }
+    ]
+   }
+  },
+  {
+   "role": "Cloud Engineer",
+   "postings": 12331,
+   "medianSalaryUsd": 90000,
+   "salarySamples": 65,
+   "remoteShare": 4.6,
+   "topSkills": [
+    {
+     "skill": "Python",
+     "share": 34.7
+    },
+    {
+     "skill": "Amazon Web Services",
+     "share": 34.3
+    },
+    {
+     "skill": "Microsoft Azure",
+     "share": 32.8
+    },
+    {
+     "skill": "SQL",
+     "share": 24.8
+    },
+    {
+     "skill": "Linux",
+     "share": 18.3
+    },
+    {
+     "skill": "Terraform",
+     "share": 17.9
+    },
+    {
+     "skill": "Kubernetes",
+     "share": 17.3
+    },
+    {
+     "skill": "Java",
+     "share": 13.6
+    },
+    {
+     "skill": "Google Cloud Platform",
+     "share": 13.4
+    },
+    {
+     "skill": "Docker",
+     "share": 12.8
+    },
+    {
+     "skill": "Windows",
+     "share": 12.3
+    },
+    {
+     "skill": "Go",
+     "share": 11.3
+    },
+    {
+     "skill": "Ansible",
+     "share": 9.1
+    },
+    {
+     "skill": "Microsoft Excel",
+     "share": 8.6
+    },
+    {
+     "skill": "Git",
+     "share": 8.4
+    }
+   ],
+   "india": {
+    "postings": 351,
+    "topSkills": [
+     {
+      "skill": "Python",
+      "share": 48.6
+     },
+     {
+      "skill": "SQL",
+      "share": 41.9
+     },
+     {
+      "skill": "Amazon Web Services",
+      "share": 33.4
+     },
+     {
+      "skill": "Microsoft Azure",
+      "share": 29.7
+     },
+     {
+      "skill": "Java",
+      "share": 20.9
+     },
+     {
+      "skill": "Google Cloud Platform",
+      "share": 20.9
+     },
+     {
+      "skill": "Apache Spark",
+      "share": 17.6
+     },
+     {
+      "skill": "JavaScript",
+      "share": 15.2
+     },
+     {
+      "skill": "Snowflake",
+      "share": 13.9
+     },
+     {
+      "skill": "Kubernetes",
+      "share": 12.5
+     },
+     {
+      "skill": "Git",
+      "share": 12.2
+     },
+     {
+      "skill": "Databricks",
+      "share": 10.8
+     },
+     {
+      "skill": "Terraform",
+      "share": 10.8
+     },
+     {
+      "skill": "Apache Kafka",
+      "share": 10.8
+     },
+     {
+      "skill": "Scala",
+      "share": 10.5
+     }
+    ]
+   }
+  }
+ ],
+ "monthly": {
+  "skills": [
+   "SQL",
+   "Python",
+   "Amazon Web Services",
+   "Microsoft Azure",
+   "R",
+   "Tableau",
+   "Microsoft Excel",
+   "Apache Spark"
+  ],
+  "points": [
+   {
+    "month": "2023-01",
+    "SQL": 57.9,
+    "Python": 56.8,
+    "Amazon Web Services": 21.3,
+    "Microsoft Azure": 19.5,
+    "R": 20.7,
+    "Tableau": 18.7,
+    "Microsoft Excel": 19.1,
+    "Apache Spark": 18.1
+   },
+   {
+    "month": "2023-02",
+    "SQL": 58.6,
+    "Python": 57.2,
+    "Amazon Web Services": 21.9,
+    "Microsoft Azure": 19.9,
+    "R": 20.2,
+    "Tableau": 19.7,
+    "Microsoft Excel": 19.2,
+    "Apache Spark": 18.2
+   },
+   {
+    "month": "2023-03",
+    "SQL": 57.8,
+    "Python": 57.2,
+    "Amazon Web Services": 22.3,
+    "Microsoft Azure": 20,
+    "R": 20.3,
+    "Tableau": 19.5,
+    "Microsoft Excel": 18.9,
+    "Apache Spark": 17.9
+   },
+   {
+    "month": "2023-04",
+    "SQL": 57.4,
+    "Python": 56.3,
+    "Amazon Web Services": 21.5,
+    "Microsoft Azure": 19.5,
+    "R": 19.6,
+    "Tableau": 19.2,
+    "Microsoft Excel": 19.5,
+    "Apache Spark": 17
+   },
+   {
+    "month": "2023-05",
+    "SQL": 59.6,
+    "Python": 59.2,
+    "Amazon Web Services": 22.9,
+    "Microsoft Azure": 20.1,
+    "R": 20.6,
+    "Tableau": 20.3,
+    "Microsoft Excel": 18.7,
+    "Apache Spark": 18.2
+   },
+   {
+    "month": "2023-06",
+    "SQL": 59.1,
+    "Python": 58.3,
+    "Amazon Web Services": 22,
+    "Microsoft Azure": 20.1,
+    "R": 20.2,
+    "Tableau": 19.7,
+    "Microsoft Excel": 19.4,
+    "Apache Spark": 18.2
+   },
+   {
+    "month": "2023-07",
+    "SQL": 58.3,
+    "Python": 57.2,
+    "Amazon Web Services": 22,
+    "Microsoft Azure": 20.1,
+    "R": 19.8,
+    "Tableau": 19.7,
+    "Microsoft Excel": 18.9,
+    "Apache Spark": 16.6
+   },
+   {
+    "month": "2023-08",
+    "SQL": 57.6,
+    "Python": 56.9,
+    "Amazon Web Services": 21.7,
+    "Microsoft Azure": 19.1,
+    "R": 20.5,
+    "Tableau": 19.6,
+    "Microsoft Excel": 19.7,
+    "Apache Spark": 16.5
+   },
+   {
+    "month": "2023-09",
+    "SQL": 56.6,
+    "Python": 56,
+    "Amazon Web Services": 21.4,
+    "Microsoft Azure": 20,
+    "R": 18.1,
+    "Tableau": 18.3,
+    "Microsoft Excel": 18.9,
+    "Apache Spark": 16.4
+   },
+   {
+    "month": "2023-10",
+    "SQL": 55.8,
+    "Python": 55.5,
+    "Amazon Web Services": 21.1,
+    "Microsoft Azure": 19.8,
+    "R": 18.1,
+    "Tableau": 18,
+    "Microsoft Excel": 19.1,
+    "Apache Spark": 15.8
+   },
+   {
+    "month": "2023-11",
+    "SQL": 55.9,
+    "Python": 56.4,
+    "Amazon Web Services": 21.4,
+    "Microsoft Azure": 20,
+    "R": 18.1,
+    "Tableau": 17.6,
+    "Microsoft Excel": 18.2,
+    "Apache Spark": 16.1
+   },
+   {
+    "month": "2023-12",
+    "SQL": 55.8,
+    "Python": 57,
+    "Amazon Web Services": 21.9,
+    "Microsoft Azure": 20.2,
+    "R": 17.9,
+    "Tableau": 17.8,
+    "Microsoft Excel": 18.1,
+    "Apache Spark": 16.2
+   }
+  ]
+ }
+}

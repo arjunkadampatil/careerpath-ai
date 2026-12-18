@@ -1,0 +1,32 @@
+{
+ "pairs": 20,
+ "good": {
+  "mean": 83,
+  "sd": 9.6,
+  "min": 63,
+  "max": 97
+ },
+ "poor": {
+  "mean": 2.2,
+  "sd": 2.1,
+  "min": 0,
+  "max": 7
+ },
+ "auc": 1,
+ "componentAuc": {
+  "skills": 1,
+  "semantic": 1,
+  "keywords": 1
+ },
+ "threshold": 8,
+ "accuracy": 1,
+ "top1": 10,
+ "resumes": 10,
+ "hardestNegative": {
+  "mean": 23,
+  "sd": 7.1,
+  "min": 12,
+  "max": 37
+ },
+ "minMargin": 26
+}
