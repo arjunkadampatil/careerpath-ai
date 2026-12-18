@@ -1,0 +1,210 @@
+[
+  {
+    "id": "sde",
+    "title": "Software Development Engineer",
+    "summary": "Designs, builds and maintains software systems. Writes clean, tested code in one or more general-purpose languages, solves problems with data structures and algorithms, reviews code and ships features through version control and CI/CD.",
+    "core": ["Data Structures", "Algorithms", "Object-Oriented Programming", "Java", "Python", "Git", "SQL", "System Design", "Unit Testing", "REST APIs"],
+    "nice": ["C++", "Design Patterns", "Docker", "Linux", "Operating Systems", "Computer Networks", "Agile", "Code Review"],
+    "roadmap": "https://roadmap.sh/computer-science"
+  },
+  {
+    "id": "frontend",
+    "title": "Frontend Developer",
+    "summary": "Builds responsive, accessible user interfaces for the web. Turns designs into components with HTML, CSS and JavaScript or TypeScript using frameworks like React, manages client state, calls APIs and keeps pages fast.",
+    "core": ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Responsive Design", "Accessibility", "Git", "REST APIs", "Tailwind CSS"],
+    "nice": ["Next.js", "Redux", "Jest", "Testing Library", "Vite", "Web Vitals", "Figma", "Cypress", "Playwright"],
+    "roadmap": "https://roadmap.sh/frontend"
+  },
+  {
+    "id": "backend",
+    "title": "Backend Developer",
+    "summary": "Builds server-side applications and APIs. Designs databases and REST or GraphQL endpoints, handles authentication, caching and message queues, and keeps services reliable and secure in production.",
+    "core": ["Node.js", "Java", "Python", "REST APIs", "SQL", "PostgreSQL", "Authentication", "Docker", "Git", "Database Design"],
+    "nice": ["Spring Boot", "Express.js", "Django", "Redis", "MongoDB", "Microservices", "Message Queues", "Caching", "GraphQL", "Amazon Web Services"],
+    "roadmap": "https://roadmap.sh/backend"
+  },
+  {
+    "id": "fullstack",
+    "title": "Full-Stack Developer",
+    "summary": "Owns features end to end, from the user interface to the API and database. Builds React frontends and Node.js or Python backends, designs schemas, deploys to the cloud and writes tests across the stack.",
+    "core": ["JavaScript", "TypeScript", "React", "Node.js", "Express.js", "HTML", "CSS", "REST APIs", "SQL", "MongoDB", "Git"],
+    "nice": ["Next.js", "PostgreSQL", "Docker", "Authentication", "Tailwind CSS", "CI/CD", "Jest", "Amazon Web Services", "GraphQL"],
+    "roadmap": "https://roadmap.sh/full-stack"
+  },
+  {
+    "id": "data-analyst",
+    "title": "Data Analyst",
+    "summary": "Turns raw business data into insights. Queries databases with SQL, cleans and analyses data in Excel or Python, builds dashboards in Power BI or Tableau, tracks KPIs and presents findings to stakeholders.",
+    "core": ["SQL", "Microsoft Excel", "Python", "Pandas", "Power BI", "Tableau", "Data Analysis", "Data Visualization", "Statistics", "Data Cleaning"],
+    "nice": ["Dashboards", "KPIs", "A/B Testing", "Google Sheets", "Pivot Tables", "Data Storytelling", "Looker", "R", "Communication"],
+    "roadmap": "https://roadmap.sh/data-analyst"
+  },
+  {
+    "id": "data-scientist",
+    "title": "Data Scientist",
+    "summary": "Builds statistical and machine learning models to answer business questions. Explores data, engineers features, trains and evaluates models in Python, runs experiments and communicates results.",
+    "core": ["Python", "Machine Learning", "Statistics", "SQL", "Pandas", "NumPy", "Scikit-learn", "Data Visualization", "Exploratory Data Analysis", "Feature Engineering"],
+    "nice": ["Deep Learning", "TensorFlow", "PyTorch", "A/B Testing", "Hypothesis Testing", "Jupyter", "Apache Spark", "XGBoost", "R", "Model Evaluation"],
+    "roadmap": "https://roadmap.sh/ai-data-scientist"
+  },
+  {
+    "id": "ml-engineer",
+    "title": "Machine Learning Engineer",
+    "summary": "Takes machine learning models from notebook to production. Trains deep learning models with PyTorch or TensorFlow, builds training and inference pipelines, deploys models as services and monitors them.",
+    "core": ["Python", "Machine Learning", "Deep Learning", "PyTorch", "TensorFlow", "Scikit-learn", "MLOps", "Model Deployment", "Docker", "SQL"],
+    "nice": ["Kubernetes", "MLflow", "Amazon SageMaker", "Natural Language Processing", "Computer Vision", "FastAPI", "Apache Spark", "Hugging Face", "ONNX"],
+    "roadmap": "https://roadmap.sh/mlops"
+  },
+  {
+    "id": "ai-engineer",
+    "title": "AI / LLM Engineer",
+    "summary": "Builds applications on large language models. Designs prompts, retrieval-augmented generation pipelines with embeddings and vector databases, agents and evaluations, and ships them behind APIs.",
+    "core": ["Python", "Large Language Models", "Prompt Engineering", "Retrieval-Augmented Generation", "Embeddings", "Vector Databases", "LangChain", "OpenAI API", "REST APIs", "Generative AI"],
+    "nice": ["Hugging Face", "Fine-Tuning", "AI Agents", "FastAPI", "Docker", "PyTorch", "LlamaIndex", "Natural Language Processing", "TypeScript"],
+    "roadmap": "https://roadmap.sh/ai-engineer"
+  },
+  {
+    "id": "data-engineer",
+    "title": "Data Engineer",
+    "summary": "Builds and runs the pipelines that move and transform data. Designs data warehouses and lakes, writes batch and streaming ETL with Spark, Kafka and Airflow, and models data for analytics.",
+    "core": ["SQL", "Python", "ETL", "Data Pipelines", "Apache Spark", "Apache Airflow", "Data Warehousing", "Apache Kafka", "Amazon Web Services", "Dimensional Modeling"],
+    "nice": ["Snowflake", "dbt", "Databricks", "BigQuery", "Scala", "Docker", "Hadoop", "Stream Processing", "Data Quality"],
+    "roadmap": "https://roadmap.sh/data-engineer"
+  },
+  {
+    "id": "devops",
+    "title": "DevOps Engineer",
+    "summary": "Automates how software is built, shipped and run. Builds CI/CD pipelines, containerises services with Docker and Kubernetes, manages cloud infrastructure as code with Terraform and sets up monitoring.",
+    "core": ["Linux", "Docker", "Kubernetes", "CI/CD", "Terraform", "Amazon Web Services", "Git", "Bash", "Jenkins", "Monitoring"],
+    "nice": ["Ansible", "GitHub Actions", "Prometheus", "Grafana", "Helm", "Python", "Networking", "Microsoft Azure", "Argo CD"],
+    "roadmap": "https://roadmap.sh/devops"
+  },
+  {
+    "id": "sre",
+    "title": "Site Reliability Engineer",
+    "summary": "Keeps production systems reliable at scale. Defines service level objectives, builds observability with metrics, logs and traces, automates operations, leads incident response and capacity planning.",
+    "core": ["Linux", "Site Reliability Engineering", "Observability", "Kubernetes", "Prometheus", "Incident Management", "Python", "Go", "Networking", "Distributed Systems"],
+    "nice": ["Grafana", "Terraform", "OpenTelemetry", "Capacity Planning", "Chaos Engineering", "Amazon Web Services", "Bash"],
+    "roadmap": "https://roadmap.sh/devops"
+  },
+  {
+    "id": "cloud-engineer",
+    "title": "Cloud Engineer",
+    "summary": "Designs and operates infrastructure on AWS, Azure or Google Cloud. Sets up networking, compute, storage and identity, automates with infrastructure as code and keeps costs and security under control.",
+    "core": ["Amazon Web Services", "Microsoft Azure", "Google Cloud Platform", "Cloud Architecture", "Terraform", "Linux", "Networking", "AWS IAM", "Docker", "Serverless"],
+    "nice": ["Kubernetes", "Cloud Security", "Cost Optimization", "Python", "CI/CD", "Amazon VPC", "AWS Lambda", "Ansible"],
+    "roadmap": "https://roadmap.sh/aws"
+  },
+  {
+    "id": "qa",
+    "title": "QA / Test Automation Engineer",
+    "summary": "Makes sure software works before users see it. Writes test plans and test cases, automates UI and API tests with Selenium, Playwright or Cypress, runs regression suites in CI and tracks bugs.",
+    "core": ["Manual Testing", "Test Automation", "Selenium", "API Testing", "Regression Testing", "Bug Tracking", "Test Planning", "Java", "Python", "Jira"],
+    "nice": ["Playwright", "Cypress", "Postman", "TestNG", "JUnit", "pytest", "CI/CD", "Performance Testing", "ISTQB", "SQL"],
+    "roadmap": "https://roadmap.sh/qa"
+  },
+  {
+    "id": "android",
+    "title": "Android Developer",
+    "summary": "Builds native Android apps in Kotlin. Uses Jetpack Compose, MVVM, coroutines, Room and Retrofit, integrates REST APIs and Firebase, and publishes to the Google Play Store.",
+    "core": ["Android", "Kotlin", "Java", "Jetpack Compose", "Android Studio", "MVVM", "Coroutines", "REST APIs", "Retrofit", "Room Database"],
+    "nice": ["Firebase", "Android Jetpack", "Dagger", "Material Design", "Git", "Unit Testing", "Google Play Console", "Kotlin Multiplatform"],
+    "roadmap": "https://roadmap.sh/android"
+  },
+  {
+    "id": "ios",
+    "title": "iOS Developer",
+    "summary": "Builds native iPhone and iPad apps in Swift. Uses SwiftUI and UIKit, Combine, Core Data and URLSession networking, writes XCTest tests and ships through App Store Connect.",
+    "core": ["iOS", "Swift", "SwiftUI", "UIKit", "Xcode", "Core Data", "REST APIs", "MVVM", "Git", "XCTest"],
+    "nice": ["Combine Framework", "Objective-C", "Firebase", "App Store Connect", "Push Notifications", "Core ML"],
+    "roadmap": "https://roadmap.sh/ios"
+  },
+  {
+    "id": "cross-platform-mobile",
+    "title": "Cross-Platform Mobile Developer",
+    "summary": "Builds apps for Android and iOS from one codebase with Flutter or React Native. Manages state, integrates APIs and Firebase, and handles platform-specific features and store releases.",
+    "core": ["Flutter", "Dart", "React Native", "JavaScript", "TypeScript", "Mobile Development", "REST APIs", "Firebase", "Git", "Mobile UI"],
+    "nice": ["Expo", "Redux", "Android", "iOS", "Push Notifications", "Unit Testing", "Google Play Console", "App Store Connect"],
+    "roadmap": "https://roadmap.sh/flutter"
+  },
+  {
+    "id": "security",
+    "title": "Cybersecurity Analyst",
+    "summary": "Protects systems and data from attacks. Monitors alerts in a SIEM, investigates incidents, runs vulnerability assessments and penetration tests, and hardens networks and applications.",
+    "core": ["Cybersecurity", "Network Security", "Linux", "SIEM", "Incident Response", "Vulnerability Assessment", "Networking", "Wireshark", "OWASP", "Python"],
+    "nice": ["Burp Suite", "Metasploit", "Nmap", "Kali Linux", "CompTIA Security+", "Threat Modeling", "Cloud Security", "Ethical Hacking", "ISO 27001"],
+    "roadmap": "https://roadmap.sh/cyber-security"
+  },
+  {
+    "id": "ui-ux",
+    "title": "UI/UX Designer",
+    "summary": "Designs how products look, feel and work. Runs user research, maps flows, sketches wireframes, builds interactive prototypes and design systems in Figma, and tests designs with real users.",
+    "core": ["Figma", "UI Design", "UX Design", "User Research", "Wireframing", "Prototyping", "Design Systems", "Usability Testing", "Interaction Design", "Visual Design"],
+    "nice": ["Adobe XD", "Information Architecture", "Accessibility", "Typography", "HTML", "CSS", "Motion Design", "Adobe Illustrator"],
+    "roadmap": "https://roadmap.sh/ux-design"
+  },
+  {
+    "id": "product-manager",
+    "title": "Product Manager",
+    "summary": "Decides what to build and why. Talks to users, writes requirements and roadmaps, prioritises with engineering and design, defines success metrics and analyses product data to guide decisions.",
+    "core": ["Product Management", "Requirements Gathering", "Stakeholder Management", "Agile", "Scrum", "Jira", "Data Analysis", "Communication", "User Research", "Strategic Thinking"],
+    "nice": ["SQL", "A/B Testing", "Figma", "KPIs", "Funnel Analysis", "Mixpanel", "Market Research", "Leadership"],
+    "roadmap": "https://roadmap.sh/product-manager"
+  },
+  {
+    "id": "business-analyst",
+    "title": "Business Analyst",
+    "summary": "Bridges business needs and technical teams. Gathers and documents requirements, maps processes, analyses data in Excel and SQL, builds reports and dashboards and supports user acceptance testing.",
+    "core": ["Requirements Gathering", "Microsoft Excel", "SQL", "Stakeholder Management", "Data Analysis", "Power BI", "Reporting", "Communication", "UML", "Agile"],
+    "nice": ["Tableau", "Jira", "Confluence", "Acceptance Testing", "Microsoft PowerPoint", "Business Intelligence", "Dashboards", "Analytical Skills"],
+    "roadmap": "https://roadmap.sh/bi-analyst"
+  },
+  {
+    "id": "embedded",
+    "title": "Embedded Systems Engineer",
+    "summary": "Writes software that runs on hardware. Programs microcontrollers in C and C++, writes firmware and device drivers, works with RTOS, communication protocols like I2C, SPI and UART, and debugs on real boards.",
+    "core": ["Embedded C", "C", "C++", "Microcontrollers", "Firmware", "RTOS", "I2C", "SPI", "UART", "Embedded Systems"],
+    "nice": ["Linux Kernel", "Device Drivers", "Arduino", "Raspberry Pi", "IoT", "Python", "CAN Bus", "Git", "Signal Processing"],
+    "roadmap": "https://roadmap.sh/cpp"
+  },
+  {
+    "id": "game-dev",
+    "title": "Game Developer",
+    "summary": "Builds games and interactive experiences. Programs gameplay, physics and UI in Unity with C# or Unreal Engine with C++, works with graphics and shaders, and optimises performance across platforms.",
+    "core": ["Game Development", "Unity", "C#", "Unreal Engine", "C++", "Game Design", "Physics Engines", "Shaders", "Object-Oriented Programming", "Git"],
+    "nice": ["Blender", "OpenGL", "Godot", "Augmented Reality", "Virtual Reality", "Performance Optimization", "Mathematics for ML"],
+    "roadmap": "https://roadmap.sh/game-developer"
+  },
+  {
+    "id": "blockchain",
+    "title": "Blockchain Developer",
+    "summary": "Builds decentralised applications and smart contracts. Writes Solidity contracts for Ethereum, tests and deploys them with Hardhat, and connects web frontends with ethers.js.",
+    "core": ["Blockchain", "Solidity", "Ethereum", "Smart Contracts", "Web3", "Hardhat", "JavaScript", "Ethers.js", "Cryptography", "Git"],
+    "nice": ["Rust", "Solana", "DeFi", "TypeScript", "React", "Node.js", "Security Auditing", "Go"],
+    "roadmap": "https://roadmap.sh/blockchain"
+  },
+  {
+    "id": "java-developer",
+    "title": "Java Developer",
+    "summary": "Builds enterprise backend applications in Java. Uses Spring Boot, Hibernate and JPA, designs REST APIs and microservices, works with relational databases and builds with Maven or Gradle.",
+    "core": ["Java", "Spring Boot", "Spring", "Hibernate", "JPA", "REST APIs", "Microservices", "SQL", "Maven", "JUnit"],
+    "nice": ["Spring Security", "Docker", "Kubernetes", "Apache Kafka", "MySQL", "PostgreSQL", "Gradle", "Mockito", "Design Patterns"],
+    "roadmap": "https://roadmap.sh/java"
+  },
+  {
+    "id": "python-developer",
+    "title": "Python Developer",
+    "summary": "Builds applications, APIs and automation in Python. Uses Django, Flask or FastAPI, works with SQL databases and ORMs, writes pytest tests and scripts data processing jobs.",
+    "core": ["Python", "Django", "Flask", "FastAPI", "REST APIs", "SQL", "PostgreSQL", "pytest", "Git", "Object-Oriented Programming"],
+    "nice": ["Celery", "Redis", "Docker", "SQLAlchemy", "Pandas", "Linux", "Amazon Web Services", "Asynchronous Programming"],
+    "roadmap": "https://roadmap.sh/python"
+  },
+  {
+    "id": "dotnet-developer",
+    "title": ".NET Developer",
+    "summary": "Builds web applications and services on the Microsoft stack. Writes C# with ASP.NET and .NET, uses Entity Framework and SQL Server, and deploys to Azure.",
+    "core": ["C#", ".NET", "ASP.NET", "Entity Framework", "Microsoft SQL Server", "REST APIs", "Microsoft Azure", "Object-Oriented Programming", "Git", "SQL"],
+    "nice": ["Blazor", "Azure DevOps", "Microservices", "Docker", "JavaScript", "Angular", "Unit Testing", "Design Patterns"],
+    "roadmap": "https://roadmap.sh/aspnet-core"
+  }
+]
