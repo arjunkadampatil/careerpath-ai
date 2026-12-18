@@ -1,0 +1,781 @@
+{
+ "note": "Synthetic data: see eval/data.ts",
+ "summary": {
+  "pairs": 20,
+  "good": {
+   "mean": 83,
+   "sd": 9.6,
+   "min": 63,
+   "max": 97
+  },
+  "poor": {
+   "mean": 2.2,
+   "sd": 2.1,
+   "min": 0,
+   "max": 7
+  },
+  "auc": 1,
+  "componentAuc": {
+   "skills": 1,
+   "semantic": 1,
+   "keywords": 1
+  },
+  "threshold": 8,
+  "accuracy": 1,
+  "top1": 10,
+  "resumes": 10,
+  "hardestNegative": {
+   "mean": 23,
+   "sd": 7.1,
+   "min": 12,
+   "max": 37
+  },
+  "minMargin": 26
+ },
+ "pairs": [
+  {
+   "resume": "r-frontend",
+   "job": "j-frontend",
+   "overall": 78,
+   "skills": 84,
+   "semantic": 54,
+   "keywords": 100,
+   "semanticRaw": 0.5207841443543036,
+   "tfidfRaw": 0.38334274599564155,
+   "label": "good"
+  },
+  {
+   "resume": "r-java-backend",
+   "job": "j-java-backend",
+   "overall": 82,
+   "skills": 88,
+   "semantic": 63,
+   "keywords": 100,
+   "semanticRaw": 0.5673466049675118,
+   "tfidfRaw": 0.4027144803459952,
+   "label": "good"
+  },
+  {
+   "resume": "r-data-analyst",
+   "job": "j-data-analyst",
+   "overall": 92,
+   "skills": 89,
+   "semantic": 90,
+   "keywords": 100,
+   "semanticRaw": 0.7017427487225575,
+   "tfidfRaw": 0.3765140150357059,
+   "label": "good"
+  },
+  {
+   "resume": "r-data-scientist",
+   "job": "j-data-scientist",
+   "overall": 63,
+   "skills": 80,
+   "semantic": 19,
+   "keywords": 97,
+   "semanticRaw": 0.3437233412287229,
+   "tfidfRaw": 0.340451249775788,
+   "label": "good"
+  },
+  {
+   "resume": "r-ml-engineer",
+   "job": "j-ml-engineer",
+   "overall": 78,
+   "skills": 87,
+   "semantic": 53,
+   "keywords": 100,
+   "semanticRaw": 0.514970439060459,
+   "tfidfRaw": 0.51695861731094,
+   "label": "good"
+  },
+  {
+   "resume": "r-devops",
+   "job": "j-devops",
+   "overall": 93,
+   "skills": 93,
+   "semantic": 88,
+   "keywords": 100,
+   "semanticRaw": 0.6920504242979736,
+   "tfidfRaw": 0.4479759241201631,
+   "label": "good"
+  },
+  {
+   "resume": "r-android",
+   "job": "j-android",
+   "overall": 83,
+   "skills": 84,
+   "semantic": 71,
+   "keywords": 100,
+   "semanticRaw": 0.6025724302620853,
+   "tfidfRaw": 0.4217144764962051,
+   "label": "good"
+  },
+  {
+   "resume": "r-qa",
+   "job": "j-qa",
+   "overall": 81,
+   "skills": 72,
+   "semantic": 77,
+   "keywords": 100,
+   "semanticRaw": 0.6332028748235772,
+   "tfidfRaw": 0.5088282933232929,
+   "label": "good"
+  },
+  {
+   "resume": "r-security",
+   "job": "j-security",
+   "overall": 97,
+   "skills": 100,
+   "semantic": 90,
+   "keywords": 100,
+   "semanticRaw": 0.6993469225579231,
+   "tfidfRaw": 0.4842843429300182,
+   "label": "good"
+  },
+  {
+   "resume": "r-uiux",
+   "job": "j-uiux",
+   "overall": 83,
+   "skills": 83,
+   "semantic": 72,
+   "keywords": 100,
+   "semanticRaw": 0.6110596663212948,
+   "tfidfRaw": 0.4417310826541386,
+   "label": "good"
+  },
+  {
+   "resume": "r-frontend",
+   "job": "j-security",
+   "overall": 0,
+   "skills": 0,
+   "semantic": 0,
+   "keywords": 0,
+   "semanticRaw": 0.22204685638587923,
+   "tfidfRaw": 0,
+   "label": "poor"
+  },
+  {
+   "resume": "r-java-backend",
+   "job": "j-uiux",
+   "overall": 2,
+   "skills": 0,
+   "semantic": 0,
+   "keywords": 7,
+   "semanticRaw": 0.1582787224915191,
+   "tfidfRaw": 0.02414575488483204,
+   "label": "poor"
+  },
+  {
+   "resume": "r-data-analyst",
+   "job": "j-android",
+   "overall": 1,
+   "skills": 0,
+   "semantic": 0,
+   "keywords": 4,
+   "semanticRaw": 0.20125970760178158,
+   "tfidfRaw": 0.015088409911589471,
+   "label": "poor"
+  },
+  {
+   "resume": "r-data-scientist",
+   "job": "j-devops",
+   "overall": 2,
+   "skills": 3,
+   "semantic": 0,
+   "keywords": 2,
+   "semanticRaw": 0.1552898099977213,
+   "tfidfRaw": 0.006375035545470368,
+   "label": "poor"
+  },
+  {
+   "resume": "r-ml-engineer",
+   "job": "j-qa",
+   "overall": 4,
+   "skills": 8,
+   "semantic": 0,
+   "keywords": 5,
+   "semanticRaw": 0.16664738622387026,
+   "tfidfRaw": 0.01872658139892231,
+   "label": "poor"
+  },
+  {
+   "resume": "r-devops",
+   "job": "j-data-analyst",
+   "overall": 3,
+   "skills": 6,
+   "semantic": 0,
+   "keywords": 2,
+   "semanticRaw": 0.21997117113939332,
+   "tfidfRaw": 0.00726932711523633,
+   "label": "poor"
+  },
+  {
+   "resume": "r-android",
+   "job": "j-data-scientist",
+   "overall": 0,
+   "skills": 0,
+   "semantic": 0,
+   "keywords": 1,
+   "semanticRaw": 0.1407434761133019,
+   "tfidfRaw": 0.0024808970828482987,
+   "label": "poor"
+  },
+  {
+   "resume": "r-qa",
+   "job": "j-uiux",
+   "overall": 1,
+   "skills": 0,
+   "semantic": 0,
+   "keywords": 3,
+   "semanticRaw": 0.24760861144780832,
+   "tfidfRaw": 0.011792455755095072,
+   "label": "poor"
+  },
+  {
+   "resume": "r-security",
+   "job": "j-frontend",
+   "overall": 2,
+   "skills": 0,
+   "semantic": 0,
+   "keywords": 8,
+   "semanticRaw": 0.23750354108587304,
+   "tfidfRaw": 0.02868182253473872,
+   "label": "poor"
+  },
+  {
+   "resume": "r-uiux",
+   "job": "j-java-backend",
+   "overall": 7,
+   "skills": 0,
+   "semantic": 7,
+   "keywords": 20,
+   "semanticRaw": 0.28419929325613064,
+   "tfidfRaw": 0.07096003652776774,
+   "label": "poor"
+  }
+ ],
+ "margins": [
+  {
+   "resume": "r-frontend",
+   "right": 78,
+   "hardestNegative": "j-uiux",
+   "hardestScore": 22,
+   "margin": 56
+  },
+  {
+   "resume": "r-java-backend",
+   "right": 82,
+   "hardestNegative": "j-devops",
+   "hardestScore": 27,
+   "margin": 55
+  },
+  {
+   "resume": "r-data-analyst",
+   "right": 92,
+   "hardestNegative": "j-data-scientist",
+   "hardestScore": 26,
+   "margin": 66
+  },
+  {
+   "resume": "r-data-scientist",
+   "right": 63,
+   "hardestNegative": "j-data-analyst",
+   "hardestScore": 37,
+   "margin": 26
+  },
+  {
+   "resume": "r-ml-engineer",
+   "right": 78,
+   "hardestNegative": "j-data-scientist",
+   "hardestScore": 27,
+   "margin": 51
+  },
+  {
+   "resume": "r-devops",
+   "right": 93,
+   "hardestNegative": "j-ml-engineer",
+   "hardestScore": 24,
+   "margin": 69
+  },
+  {
+   "resume": "r-android",
+   "right": 83,
+   "hardestNegative": "j-java-backend",
+   "hardestScore": 14,
+   "margin": 69
+  },
+  {
+   "resume": "r-qa",
+   "right": 81,
+   "hardestNegative": "j-data-analyst",
+   "hardestScore": 19,
+   "margin": 62
+  },
+  {
+   "resume": "r-security",
+   "right": 97,
+   "hardestNegative": "j-qa",
+   "hardestScore": 12,
+   "margin": 85
+  },
+  {
+   "resume": "r-uiux",
+   "right": 83,
+   "hardestNegative": "j-frontend",
+   "hardestScore": 22,
+   "margin": 61
+  }
+ ],
+ "matrix": [
+  {
+   "resume": "r-frontend",
+   "ranked": [
+    [
+     "j-frontend",
+     78
+    ],
+    [
+     "j-uiux",
+     22
+    ],
+    [
+     "j-android",
+     11
+    ],
+    [
+     "j-qa",
+     9
+    ],
+    [
+     "j-data-analyst",
+     6
+    ],
+    [
+     "j-devops",
+     3
+    ],
+    [
+     "j-data-scientist",
+     2
+    ],
+    [
+     "j-java-backend",
+     1
+    ],
+    [
+     "j-ml-engineer",
+     1
+    ],
+    [
+     "j-security",
+     0
+    ]
+   ]
+  },
+  {
+   "resume": "r-java-backend",
+   "ranked": [
+    [
+     "j-java-backend",
+     82
+    ],
+    [
+     "j-devops",
+     27
+    ],
+    [
+     "j-android",
+     16
+    ],
+    [
+     "j-qa",
+     12
+    ],
+    [
+     "j-ml-engineer",
+     11
+    ],
+    [
+     "j-security",
+     6
+    ],
+    [
+     "j-data-analyst",
+     2
+    ],
+    [
+     "j-uiux",
+     2
+    ],
+    [
+     "j-frontend",
+     1
+    ],
+    [
+     "j-data-scientist",
+     0
+    ]
+   ]
+  },
+  {
+   "resume": "r-data-analyst",
+   "ranked": [
+    [
+     "j-data-analyst",
+     92
+    ],
+    [
+     "j-data-scientist",
+     26
+    ],
+    [
+     "j-security",
+     18
+    ],
+    [
+     "j-qa",
+     8
+    ],
+    [
+     "j-java-backend",
+     4
+    ],
+    [
+     "j-ml-engineer",
+     3
+    ],
+    [
+     "j-devops",
+     2
+    ],
+    [
+     "j-uiux",
+     2
+    ],
+    [
+     "j-frontend",
+     1
+    ],
+    [
+     "j-android",
+     1
+    ]
+   ]
+  },
+  {
+   "resume": "r-data-scientist",
+   "ranked": [
+    [
+     "j-data-scientist",
+     63
+    ],
+    [
+     "j-data-analyst",
+     37
+    ],
+    [
+     "j-ml-engineer",
+     13
+    ],
+    [
+     "j-java-backend",
+     6
+    ],
+    [
+     "j-qa",
+     5
+    ],
+    [
+     "j-security",
+     5
+    ],
+    [
+     "j-devops",
+     2
+    ],
+    [
+     "j-android",
+     2
+    ],
+    [
+     "j-frontend",
+     1
+    ],
+    [
+     "j-uiux",
+     1
+    ]
+   ]
+  },
+  {
+   "resume": "r-ml-engineer",
+   "ranked": [
+    [
+     "j-ml-engineer",
+     78
+    ],
+    [
+     "j-data-scientist",
+     27
+    ],
+    [
+     "j-devops",
+     20
+    ],
+    [
+     "j-java-backend",
+     13
+    ],
+    [
+     "j-data-analyst",
+     9
+    ],
+    [
+     "j-qa",
+     4
+    ],
+    [
+     "j-security",
+     2
+    ],
+    [
+     "j-android",
+     1
+    ],
+    [
+     "j-uiux",
+     1
+    ],
+    [
+     "j-frontend",
+     0
+    ]
+   ]
+  },
+  {
+   "resume": "r-devops",
+   "ranked": [
+    [
+     "j-devops",
+     93
+    ],
+    [
+     "j-ml-engineer",
+     24
+    ],
+    [
+     "j-java-backend",
+     23
+    ],
+    [
+     "j-security",
+     21
+    ],
+    [
+     "j-qa",
+     17
+    ],
+    [
+     "j-data-scientist",
+     5
+    ],
+    [
+     "j-data-analyst",
+     3
+    ],
+    [
+     "j-android",
+     3
+    ],
+    [
+     "j-frontend",
+     1
+    ],
+    [
+     "j-uiux",
+     0
+    ]
+   ]
+  },
+  {
+   "resume": "r-android",
+   "ranked": [
+    [
+     "j-android",
+     83
+    ],
+    [
+     "j-java-backend",
+     14
+    ],
+    [
+     "j-qa",
+     8
+    ],
+    [
+     "j-frontend",
+     2
+    ],
+    [
+     "j-ml-engineer",
+     1
+    ],
+    [
+     "j-uiux",
+     1
+    ],
+    [
+     "j-data-analyst",
+     0
+    ],
+    [
+     "j-data-scientist",
+     0
+    ],
+    [
+     "j-devops",
+     0
+    ],
+    [
+     "j-security",
+     0
+    ]
+   ]
+  },
+  {
+   "resume": "r-qa",
+   "ranked": [
+    [
+     "j-qa",
+     81
+    ],
+    [
+     "j-data-analyst",
+     19
+    ],
+    [
+     "j-java-backend",
+     13
+    ],
+    [
+     "j-frontend",
+     11
+    ],
+    [
+     "j-data-scientist",
+     11
+    ],
+    [
+     "j-android",
+     11
+    ],
+    [
+     "j-security",
+     8
+    ],
+    [
+     "j-devops",
+     5
+    ],
+    [
+     "j-ml-engineer",
+     3
+    ],
+    [
+     "j-uiux",
+     1
+    ]
+   ]
+  },
+  {
+   "resume": "r-security",
+   "ranked": [
+    [
+     "j-security",
+     97
+    ],
+    [
+     "j-qa",
+     12
+    ],
+    [
+     "j-data-analyst",
+     6
+    ],
+    [
+     "j-devops",
+     6
+    ],
+    [
+     "j-data-scientist",
+     5
+    ],
+    [
+     "j-ml-engineer",
+     3
+    ],
+    [
+     "j-frontend",
+     2
+    ],
+    [
+     "j-java-backend",
+     1
+    ],
+    [
+     "j-android",
+     0
+    ],
+    [
+     "j-uiux",
+     0
+    ]
+   ]
+  },
+  {
+   "resume": "r-uiux",
+   "ranked": [
+    [
+     "j-uiux",
+     83
+    ],
+    [
+     "j-frontend",
+     22
+    ],
+    [
+     "j-data-analyst",
+     12
+    ],
+    [
+     "j-android",
+     11
+    ],
+    [
+     "j-qa",
+     10
+    ],
+    [
+     "j-java-backend",
+     7
+    ],
+    [
+     "j-data-scientist",
+     7
+    ],
+    [
+     "j-security",
+     3
+    ],
+    [
+     "j-ml-engineer",
+     1
+    ],
+    [
+     "j-devops",
+     0
+    ]
+   ]
+  }
+ ]
+}
