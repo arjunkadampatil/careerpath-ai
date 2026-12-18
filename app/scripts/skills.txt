@@ -1,0 +1,1011 @@
+# CareerPath AI skill taxonomy (source). One skill per line: Name | alias; alias; ...
+# A leading "!" makes that name or alias match case-sensitively as a whole word (for words like Go, R or Excel).
+# "## Category" starts a category. Compiled to src/data/skills.json by scripts/build-skills.ts.
+
+## Programming languages
+Python | python3; py
+Java | java se; java ee; core java
+JavaScript | js; ecmascript; es6; es2015; vanilla js
+TypeScript | ts
+!C | c language; c programming; ansi c
+C++ | cpp; c plus plus
+C# | c sharp; csharp
+!Go | golang
+Rust
+Kotlin
+Swift | swiftlang
+Objective-C | objective c; objc
+!Ruby
+PHP
+Scala
+!R | r programming; r language; rstudio
+MATLAB
+!Julia
+Perl
+Lua
+Haskell
+Elixir
+Erlang
+Clojure
+F#
+Dart
+Groovy
+Visual Basic | vb.net; vba; visual basic for applications
+Assembly | assembly language; x86 assembly; arm assembly
+Fortran
+COBOL
+Bash | shell scripting; bash scripting; shell script
+PowerShell
+SQL | structured query language
+PL/SQL | plsql
+T-SQL | tsql; transact-sql
+Solidity
+Zig
+OCaml
+Prolog
+Lisp | common lisp
+!Scheme
+Apex
+ABAP
+Delphi
+Verilog
+VHDL
+SystemVerilog
+CUDA
+OpenCL
+WebAssembly | wasm
+GraphQL
+Elm
+Nim
+Racket
+SAS
+
+## Frontend
+HTML | html5
+CSS | css3
+React | react.js; reactjs; react js
+Angular | angular.js; angularjs; angular 2+
+Vue.js | vue; vuejs; vue 3
+Svelte | sveltejs
+SvelteKit
+Next.js | nextjs; next js
+Nuxt.js | nuxt; nuxtjs
+!Remix
+Gatsby
+Astro
+SolidJS | solid.js
+Preact
+Ember.js | ember; emberjs
+Backbone.js | backbone
+jQuery
+Redux | redux toolkit; rtk
+Redux-Saga
+MobX
+Zustand
+Recoil
+React Query | tanstack query
+React Router
+Vuex
+Pinia
+NgRx
+RxJS
+Tailwind CSS | tailwind; tailwindcss
+Bootstrap
+Material UI | mui; material-ui
+Chakra UI
+Ant Design | antd
+Sass | scss
+Less CSS | !Less
+Styled Components | styled-components
+!Emotion
+CSS Modules
+PostCSS
+Webpack
+Vite | vitejs
+Rollup
+!Parcel
+esbuild
+Babel
+Storybook
+Three.js | threejs
+D3.js | d3; d3js
+Chart.js | chartjs
+WebGL
+Canvas API | html canvas
+Web Components
+Shadow DOM
+Responsive Design | responsive web design; mobile-first design
+Accessibility | web accessibility; a11y; wcag
+Progressive Web Apps | pwa; progressive web app
+Service Workers | service worker
+Web Workers | web worker
+Server-Side Rendering | ssr
+Static Site Generation | ssg
+Micro Frontends | micro-frontends
+DOM | document object model
+Browser DevTools | chrome devtools
+jQuery UI
+!Lit
+Qwik
+htmx
+Alpine.js
+Framer Motion
+GSAP
+Handlebars
+Pug
+EJS
+Thymeleaf
+Jinja | jinja2
+Web Vitals | core web vitals
+Lighthouse
+Internationalization | i18n
+
+## Backend
+Node.js | node; nodejs; node js
+Express.js | express.js; expressjs; !Express
+NestJS | nest.js
+Fastify
+Koa
+Hapi
+Deno
+!Bun
+Django | django rest framework; drf
+Flask
+FastAPI
+!Pyramid
+Tornado
+Celery
+!Spring | spring framework
+Spring Boot | springboot
+Spring MVC
+Spring Security
+Spring Cloud
+Hibernate
+JPA | java persistence api
+Maven
+Gradle
+Jakarta EE | j2ee
+Quarkus
+Micronaut
+Vert.x
+Ruby on Rails | rails; ror
+Sinatra
+Laravel
+Symfony
+CodeIgniter
+ASP.NET | asp.net core; asp.net mvc
+.NET | dotnet; .net core; .net framework
+Entity Framework | ef core
+Blazor
+!Gin
+!Echo
+!Fiber
+Actix
+Axum
+!Phoenix
+Ktor
+REST APIs | !REST; restful; rest api; rest apis; restful api; restful services
+gRPC
+WebSockets | websocket; socket.io
+SOAP
+OpenAPI | swagger
+JSON
+XML
+Protocol Buffers | protobuf
+OAuth | oauth2; oauth 2.0
+JWT | json web token; json web tokens
+Authentication
+Authorization
+Session Management
+API Design
+API Gateway
+Rate Limiting
+Caching
+Message Queues | message queue
+Background Jobs
+Server-Sent Events | sse
+tRPC
+Apollo GraphQL | apollo
+Prisma
+Sequelize
+TypeORM
+Mongoose
+SQLAlchemy
+Drizzle ORM | drizzle
+Knex.js | knex
+MyBatis
+Nginx
+Apache HTTP Server | apache httpd
+Tomcat
+Gunicorn
+Uvicorn
+PM2
+
+## Mobile
+Android | android development; android sdk
+iOS | ios development
+React Native
+Flutter
+Jetpack Compose
+SwiftUI
+UIKit
+Xamarin
+.NET MAUI | maui
+Ionic
+Capacitor
+Cordova
+!Expo
+Kotlin Multiplatform | kmm; kmp
+Android Studio
+Xcode
+Room Database | room persistence library; android room
+Retrofit
+Firebase
+Core Data
+Realm
+Gradle Kotlin DSL
+Material Design
+Android Jetpack | jetpack
+MVVM
+Dagger | dagger hilt; hilt
+Coroutines | kotlin coroutines
+Combine Framework | swift combine
+App Store Connect
+Google Play Console
+Push Notifications | fcm; firebase cloud messaging
+Mobile UI
+Deep Linking
+In-App Purchases
+!Unity
+
+## Databases
+MySQL
+PostgreSQL | postgres; psql
+SQLite
+Microsoft SQL Server | sql server; mssql; ms sql
+Oracle Database | oracle db; oracle
+MariaDB
+MongoDB | mongo
+Redis
+Cassandra | apache cassandra
+DynamoDB | amazon dynamodb
+Couchbase
+CouchDB
+Neo4j
+Elasticsearch | elastic search
+OpenSearch
+Solr | apache solr
+InfluxDB
+TimescaleDB
+ClickHouse
+Snowflake
+BigQuery | google bigquery
+Amazon Redshift | redshift
+Azure SQL
+Cosmos DB | azure cosmos db
+Firestore | cloud firestore
+Supabase
+PlanetScale
+CockroachDB
+Memcached
+HBase
+Teradata
+IBM Db2 | db2
+Pinecone
+Weaviate
+Milvus
+Chroma | chromadb
+pgvector
+Qdrant
+FAISS
+Vector Databases | vector database; vector db
+Database Design | schema design; data modeling; data modelling
+Normalization | database normalization
+Indexing | database indexing
+Query Optimization
+Stored Procedures
+Transactions | acid
+NoSQL
+Relational Databases | rdbms; relational database
+Replication | database replication
+Sharding
+Database Migrations | flyway; liquibase; alembic
+Delta Lake
+Apache Iceberg | iceberg
+Apache Hudi | hudi
+DuckDB
+
+## Cloud
+Amazon Web Services | aws; amazon web services (aws)
+Microsoft Azure | azure
+Google Cloud Platform | gcp; google cloud
+Amazon EC2 | ec2
+Amazon S3 | s3
+AWS Lambda
+Amazon RDS | rds
+Amazon ECS | ecs
+Amazon EKS | eks
+AWS Fargate | fargate
+Amazon CloudFront | cloudfront
+Amazon Route 53 | route 53; route53
+Amazon VPC | vpc
+AWS IAM | iam
+Amazon SQS | sqs
+Amazon SNS | sns
+Amazon Kinesis | kinesis
+AWS Glue
+Amazon Athena | athena
+Amazon EMR | emr
+Amazon SageMaker | sagemaker
+Amazon Bedrock | bedrock
+AWS CloudFormation | cloudformation
+AWS CDK | cdk
+AWS Step Functions | step functions
+Amazon API Gateway
+Amazon CloudWatch | cloudwatch
+AWS Elastic Beanstalk | elastic beanstalk
+AWS Amplify
+Amazon Cognito | cognito
+Azure Functions
+Azure DevOps
+Azure Kubernetes Service | aks
+Azure App Service
+Azure Blob Storage
+Azure Data Factory | adf
+Azure Synapse | synapse analytics
+Azure Machine Learning | azure ml
+Azure Active Directory | azure ad; entra id
+Azure OpenAI
+Google Kubernetes Engine | gke
+Google Cloud Run | cloud run
+Google Cloud Functions | cloud functions
+Google Cloud Storage | gcs
+Google Compute Engine
+Google Pub/Sub | pub/sub; pubsub
+Dataflow | google dataflow
+Dataproc
+Vertex AI
+Firebase Hosting
+Cloudflare | cloudflare workers
+Vercel
+Netlify
+Heroku
+DigitalOcean
+!Render
+Railway
+Linode
+Oracle Cloud | oci
+IBM Cloud
+Alibaba Cloud
+Serverless | serverless architecture; serverless framework
+Cloud Computing
+Multi-Cloud | multi cloud
+Cloud Architecture
+Cloud Security
+Cost Optimization | finops
+CDN | content delivery network
+Load Balancing | load balancer; elb; alb
+Auto Scaling | autoscaling
+High Availability
+Disaster Recovery
+
+## DevOps and infrastructure
+Docker | dockerfile; containerization; containers
+Kubernetes | k8s
+Helm | helm charts
+Terraform
+Pulumi
+Ansible
+!Chef
+!Puppet
+Vagrant
+Packer
+Jenkins
+GitHub Actions
+GitLab CI | gitlab ci/cd
+CircleCI
+Travis CI
+Azure Pipelines
+Argo CD | argocd
+!Flux | fluxcd
+Spinnaker
+Tekton
+CI/CD | ci cd; continuous integration; continuous delivery; continuous deployment
+Infrastructure as Code | iac
+GitOps
+DevOps
+DevSecOps
+Site Reliability Engineering | sre
+Prometheus
+Grafana
+Datadog
+New Relic
+Splunk
+ELK Stack | elk; elastic stack
+Logstash
+Kibana
+Fluentd
+Jaeger
+OpenTelemetry
+Zipkin
+PagerDuty
+Nagios
+Zabbix
+Observability
+Monitoring
+Logging
+Alerting
+Istio
+Linkerd
+Envoy
+Service Mesh
+Consul
+HashiCorp Vault | !Vault
+Linux | gnu/linux
+Ubuntu
+CentOS
+Red Hat | rhel; red hat enterprise linux
+Debian
+Unix
+Windows Server
+!Shell
+Networking
+TCP/IP | tcp; ip networking
+DNS
+HTTP | https; http/2
+SSH
+Firewalls | firewall
+VPN
+Containers Orchestration | container orchestration
+Docker Compose | docker-compose
+Podman
+OpenShift
+Rancher
+Nomad
+Systemd
+Cron | cron jobs
+SonarQube
+Nexus | nexus repository
+Artifactory | jfrog artifactory
+Chaos Engineering
+Blue-Green Deployment | blue green deployment
+Canary Releases | canary deployment
+Incident Management
+Capacity Planning
+Release Management
+Configuration Management
+Virtualization | vmware; virtual machines
+Proxmox
+
+## Data engineering
+Apache Spark | !Spark; spark sql
+PySpark
+Apache Kafka | kafka
+Apache Flink | flink
+Apache Airflow | airflow
+Apache Beam
+Hadoop | apache hadoop; hdfs
+Apache Hive | !Hive
+Apache NiFi | nifi
+Databricks
+dbt | data build tool
+Fivetran
+Airbyte
+Stitch Data
+Talend
+Informatica
+SSIS
+Apache Pulsar | pulsar
+RabbitMQ
+ActiveMQ
+Amazon MSK
+Data Pipelines | data pipeline; etl pipelines
+ETL | extract transform load
+ELT
+Data Warehousing | data warehouse
+Data Lakes | data lake
+Lakehouse | data lakehouse
+Data Governance
+Data Quality
+Data Lineage
+Data Catalog
+Batch Processing
+Stream Processing | streaming data; real-time data processing
+Change Data Capture | cdc
+Dimensional Modeling | star schema; snowflake schema
+Parquet | apache parquet
+Avro
+ORC
+Prefect
+Dagster
+Luigi
+Great Expectations
+Trino | presto
+Apache Druid | druid
+Kafka Streams
+Spark Streaming | structured streaming
+Data Mesh
+Big Data
+
+## Data analysis and BI
+Microsoft Excel | !Excel; ms excel; advanced excel
+Google Sheets
+Pivot Tables | pivot table
+VLOOKUP | xlookup
+Power BI | powerbi; power bi desktop
+Tableau
+Looker | looker studio; google data studio
+Qlik | qlikview; qlik sense
+Metabase
+Apache Superset
+Power Query
+DAX
+SPSS
+Stata
+Alteryx
+KNIME
+Pandas
+NumPy
+Matplotlib
+Seaborn
+Plotly
+!Dash | plotly dash
+Streamlit
+Jupyter | jupyter notebook; jupyterlab
+Google Colab | colab
+Data Analysis | data analytics
+Data Visualization | data visualisation; dataviz
+Data Cleaning | data wrangling; data cleansing
+Exploratory Data Analysis | eda
+Statistics | statistical analysis
+Descriptive Statistics
+Inferential Statistics
+Hypothesis Testing
+A/B Testing | ab testing; split testing
+Regression Analysis
+Time Series Analysis | time series; forecasting
+Dashboards | dashboard; dashboarding
+KPIs | kpi
+Reporting
+Business Intelligence | !BI
+Google Analytics | ga4
+Mixpanel
+Amplitude
+!Segment
+Excel Macros | macros
+Probability
+Data Storytelling
+Cohort Analysis
+Funnel Analysis
+Market Research
+
+## Machine learning and AI
+Machine Learning | ml
+Deep Learning | dl
+Artificial Intelligence | ai
+Scikit-learn | sklearn; scikit learn
+TensorFlow | tensorflow 2
+Keras
+PyTorch | torch
+JAX
+XGBoost
+LightGBM
+CatBoost
+Hugging Face | huggingface; hugging face transformers
+Transformers
+LangChain
+LlamaIndex
+OpenAI API | openai
+Large Language Models | llm; llms; large language model
+Generative AI | genai; gen ai
+Prompt Engineering
+Retrieval-Augmented Generation | rag
+Fine-Tuning | fine tuning; finetuning
+LoRA | qlora
+Embeddings | text embeddings; vector embeddings
+Natural Language Processing | nlp
+Computer Vision
+Speech Recognition | asr
+Reinforcement Learning | rl
+Recommender Systems | recommendation systems; recommendation engine
+Neural Networks | neural network; ann
+Convolutional Neural Networks | cnn; cnns
+Recurrent Neural Networks | rnn; lstm; gru
+Generative Adversarial Networks | gan; gans
+Diffusion Models | stable diffusion
+Attention Mechanism | self-attention
+BERT
+GPT
+Word2Vec
+spaCy
+NLTK
+Gensim
+OpenCV
+YOLO
+Detectron2
+Pillow | pil
+ONNX
+ONNX Runtime
+TensorRT
+TensorFlow Lite | tflite
+Core ML | coreml
+MLflow
+Kubeflow
+Weights & Biases | wandb
+DVC | data version control
+MLOps
+Feature Engineering
+Feature Stores | feast
+Model Deployment | model serving
+Model Evaluation
+Hyperparameter Tuning | optuna; grid search
+Cross-Validation | cross validation
+Supervised Learning
+Unsupervised Learning
+Classification
+Clustering | k-means; kmeans
+Dimensionality Reduction | pca; t-sne; umap
+Decision Trees | decision tree
+Random Forest | random forests
+Gradient Boosting
+Support Vector Machines | svm
+Logistic Regression
+Linear Regression
+Naive Bayes
+K-Nearest Neighbors | knn
+Bayesian Methods | bayesian statistics
+Anomaly Detection
+Time Series Forecasting | arima; prophet
+Sentiment Analysis
+Named Entity Recognition | ner
+Text Classification
+Object Detection
+Image Segmentation | semantic segmentation
+Image Classification
+OCR | optical character recognition; tesseract
+Data Augmentation
+Transfer Learning
+Explainable AI | xai; shap; lime
+AI Ethics | responsible ai
+Vector Search | semantic search
+AI Agents | agentic ai; ai agent
+Gemini API | gemini
+Claude API | anthropic api
+Ollama
+vLLM
+Gradio
+Statsmodels
+SciPy
+Mathematics for ML | linear algebra; calculus
+Optimization | convex optimization
+
+## Testing and QA
+Unit Testing | unit tests
+Integration Testing | integration tests
+End-to-End Testing | e2e testing; e2e tests
+Test Automation | automation testing; automated testing
+Manual Testing
+Regression Testing
+Performance Testing
+Load Testing Tools | jmeter; apache jmeter; gatling; k6; locust
+Security Testing | penetration testing; pentesting
+Usability Testing
+Acceptance Testing | uat; user acceptance testing
+Smoke Testing
+API Testing
+Test-Driven Development | tdd
+Behavior-Driven Development | bdd
+Jest
+Mocha
+Chai
+Jasmine
+Karma
+Vitest
+Cypress
+Playwright
+Selenium | selenium webdriver
+WebdriverIO
+Puppeteer
+TestCafe
+Appium
+Espresso
+XCTest
+JUnit | junit5
+TestNG
+Mockito
+pytest
+unittest
+RSpec
+Cucumber
+Postman
+SoapUI
+REST Assured | rest-assured
+Testing Library | react testing library
+Enzyme
+Test Planning | test plan; test cases; test case design
+Bug Tracking | defect tracking
+Code Coverage
+Mutation Testing
+Contract Testing | pact
+Snapshot Testing
+QA | quality assurance
+ISTQB
+Test Management | testrail; zephyr
+Static Analysis | static code analysis
+Linting | eslint; pylint; flake8; ruff
+Prettier
+
+## Security
+Cybersecurity | cyber security; information security; infosec
+Network Security
+Application Security | appsec
+OWASP | owasp top 10
+Vulnerability Assessment | vulnerability scanning
+Threat Modeling
+Cryptography | encryption
+SSL/TLS | ssl; tls
+Identity and Access Management | identity management
+Single Sign-On | sso; saml
+Multi-Factor Authentication | mfa; 2fa
+Zero Trust
+SIEM
+SOC | security operations center
+Incident Response
+Malware Analysis
+Digital Forensics | forensics
+Burp Suite
+Metasploit
+Wireshark
+Nmap
+Kali Linux
+Snort
+CISSP
+CEH | certified ethical hacker
+CompTIA Security+ | security+
+ISO 27001
+GDPR
+HIPAA
+PCI DSS
+SOC 2
+Secrets Management
+Security Auditing | security audit
+Ethical Hacking
+CTF | capture the flag
+Cloud Security Posture | cspm
+XSS | cross-site scripting
+CSRF
+SQL Injection
+Secure Coding
+
+## Tools and collaboration
+Git
+GitHub
+GitLab
+Bitbucket
+Version Control | source control
+Jira
+Confluence
+Trello
+Asana
+!Notion
+!Slack
+Microsoft Teams
+Visual Studio Code | vs code; vscode
+Visual Studio
+IntelliJ IDEA | intellij
+PyCharm
+Eclipse
+Vim | neovim
+Emacs
+npm
+Yarn
+pnpm
+pip
+Conda | anaconda
+!Poetry
+Homebrew
+Makefile | gnu make
+CMake
+Microsoft Office | ms office
+Microsoft Word | ms word
+Microsoft PowerPoint | powerpoint; ms powerpoint
+Google Workspace | g suite
+!Linear
+Miro
+Lucidchart
+draw.io
+Zapier
+Airtable
+Salesforce
+SAP
+ServiceNow
+HubSpot
+Shopify
+WordPress
+Webflow
+Contentful
+Strapi
+Sanity
+
+## Architecture and practices
+Software Architecture
+System Design
+Microservices | microservice; microservices architecture
+Monolith | monolithic architecture
+Event-Driven Architecture | event driven architecture; event sourcing
+CQRS
+Domain-Driven Design | ddd
+Clean Architecture
+Hexagonal Architecture
+Design Patterns | design pattern; gang of four
+SOLID | solid principles
+Object-Oriented Programming | oop; object oriented programming; object-oriented design; ood
+Functional Programming
+Reactive Programming
+Concurrency | multithreading; multi-threading
+Asynchronous Programming | async/await; async programming
+Distributed Systems
+Scalability
+Performance Optimization | performance tuning
+Low-Level Design | lld
+High-Level Design | hld
+Code Review | code reviews
+Pair Programming
+Refactoring
+Technical Documentation | documentation
+Agile | agile methodology; agile development
+Scrum
+Kanban
+!SAFe
+Waterfall
+Lean Methodology | lean six sigma
+Software Development Life Cycle | sdlc
+Requirements Gathering | requirement analysis
+UML
+Product Management
+Project Management
+Stakeholder Management
+Sprint Planning
+Open Source | open-source contributions
+Technical Leadership
+Mentoring | mentorship
+Software Engineering
+Full-Stack Development | full stack; full-stack; fullstack
+Frontend Development | front-end development; frontend
+Backend Development | back-end development; backend
+Web Development
+Mobile Development
+Game Development | game dev
+Embedded Systems | embedded
+API Integration | third-party integrations
+Payment Gateway Integration | payment integration; stripe; razorpay; paypal
+SEO | search engine optimization
+Web Performance
+Cross-Browser Compatibility
+
+## Computer science fundamentals
+Data Structures | data structures and algorithms; dsa
+Algorithms
+Dynamic Programming
+Graph Algorithms
+Competitive Programming | leetcode; codeforces; codechef; hackerrank
+Operating Systems | os
+Computer Architecture
+Compilers | compiler design
+Database Management Systems | dbms
+Computer Networks
+Discrete Mathematics
+Theory of Computation
+Object-Oriented Analysis
+Time Complexity | big o; complexity analysis
+Recursion
+Bit Manipulation
+Memory Management
+Garbage Collection
+Linked Lists
+Trees and Graphs
+Hashing
+Sorting Algorithms
+Problem Solving
+Parallel Computing | parallel programming
+Information Retrieval
+
+## Design and UX
+Figma
+Adobe XD
+!Sketch
+Adobe Photoshop | photoshop
+Adobe Illustrator | illustrator
+Adobe After Effects | after effects
+Adobe Premiere Pro | premiere pro
+Canva
+InVision
+Framer
+Zeplin
+UI Design | user interface design
+UX Design | user experience design; ux
+UI/UX | ui ux
+Wireframing | wireframes
+Prototyping | prototypes
+User Research
+Interaction Design
+Design Systems | design system
+Information Architecture
+Visual Design
+Typography
+Usability
+Blender
+Motion Design | motion graphics
+Human-Computer Interaction | hci
+
+## Systems, embedded and games
+Arduino
+Raspberry Pi
+Microcontrollers | microcontroller; stm32; esp32
+RTOS | freertos
+Embedded C
+Firmware
+IoT | internet of things
+MQTT
+Device Drivers
+Linux Kernel
+PLC
+CAN Bus | can protocol
+I2C
+SPI
+UART
+FPGA
+PCB Design
+Robotics | ros; robot operating system
+Signal Processing | dsp
+Control Systems
+Unreal Engine
+Godot
+Game Design
+OpenGL
+Vulkan
+DirectX
+Shaders | glsl; hlsl
+Physics Engines
+Augmented Reality | !AR; arkit; arcore
+Virtual Reality | !VR
+
+## Blockchain
+Blockchain
+Ethereum
+Smart Contracts | smart contract
+Web3 | web3.js
+Ethers.js
+Hardhat
+Truffle
+Solana
+Hyperledger
+DeFi
+NFT | nfts
+
+## Soft skills
+Communication | communication skills; verbal communication; written communication
+Teamwork | team player; collaboration
+Leadership | team leadership
+Analytical Skills | analytical thinking; critical thinking
+Time Management
+Adaptability
+Attention to Detail
+Presentation Skills | public speaking
+Customer Focus | client communication
+Ownership
+Creativity
+Negotiation
+Conflict Resolution
+Decision Making
+Self-Motivated | self motivated; self-starter
+Work Ethic
+Cross-Functional Collaboration | cross-functional teams
+Interpersonal Skills
+Emotional Intelligence
+Organizational Skills
+Multitasking
+Learning Agility | quick learner
+Coaching
+Strategic Thinking
+Business Acumen
