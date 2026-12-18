@@ -1,5 +1,6 @@
 # CareerPath AI
 
+[![Live demo](https://img.shields.io/badge/demo-careerpath--arjunkadam.vercel.app-4F46E5?logo=vercel&logoColor=white)](https://careerpath-arjunkadam.vercel.app)
 [![CI](https://github.com/arjunkadampatil/careerpath-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/arjunkadampatil/careerpath-ai/actions/workflows/ci.yml)
 ![Unit tests](https://img.shields.io/badge/unit%20tests-65%20passing-brightgreen)
 ![Coverage](https://img.shields.io/badge/coverage-94%25-brightgreen)
@@ -10,7 +11,7 @@
 
 **A resume analyzer and job-description matcher that runs entirely in your browser: an ATS-style match score, missing skills, best-fit roles and stronger bullets, without your resume ever leaving your device.**
 
-**Live demo:** https://careerpath-ai.vercel.app *(link goes live after the Vercel deploy)*
+**Live demo:** https://careerpath-arjunkadam.vercel.app (try **Use sample resume** + **Use sample job**, or upload your own; it is processed only in your browser)
 
 ![Match results: score, matched and missing skills, section breakdown](docs/screenshots/analyze-results-light.png)
 
@@ -219,7 +220,7 @@ Lighthouse (production build, mobile / desktop, performance · accessibility · 
 - [ ] A "tailor my summary" helper using the matched and missing skills
 - [ ] A larger, independently labelled evaluation set (real anonymised resumes with recruiter labels)
 - [ ] Optional WebGPU backend for faster embedding on supported browsers
-- [ ] Point the old Career Path Finder URL at this site
+- [ ] Redirect the old Career Path Finder URL (carrierpathfinder.netlify.app) here
 
 ## Team & credits
 
